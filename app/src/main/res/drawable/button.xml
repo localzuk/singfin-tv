@@ -1,0 +1,5 @@
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_focused="true"><inset android:inset="3dp"><shape><solid android:color="#7C3AED" /><stroke android:width="3dp" android:color="#FFFFFF" /><corners android:radius="6dp" /></shape></inset></item>
+    <item android:state_pressed="true"><inset android:inset="3dp"><shape><solid android:color="#7C3AED" /><corners android:radius="6dp" /></shape></inset></item>
+    <item><inset android:inset="3dp"><shape><solid android:color="#3B2A63" /><corners android:radius="6dp" /></shape></inset></item>
+</selector>

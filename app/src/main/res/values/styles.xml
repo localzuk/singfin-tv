@@ -1,0 +1,26 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:buttonStyle">@style/AppButton</item>
+        <item name="android:alertDialogTheme">@style/AppDialog</item>
+        <item name="android:colorAccent">#A78BFA</item>
+        <item name="android:windowLayoutInDisplayCutoutMode" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="28">shortEdges</item>
+    </style>
+    <style name="AppDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:colorBackgroundFloating">#21133F</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/button_row</item>
+        <item name="android:selectableItemBackground">@drawable/button_row</item>
+        <item name="android:listSelector">@drawable/button_row</item>
+        <item name="android:listViewStyle">@style/AppList</item>
+    </style>
+    <style name="AppList" parent="android:style/Widget.Material.ListView">
+        <item name="android:listSelector">@drawable/button_row</item>
+    </style>
+
+    <!-- Bold highlight, so the selected button is clear across a room -->
+    <style name="AppButton" parent="android:style/Widget.Material.Button">
+        <item name="android:background">@drawable/button</item>
+        <item name="android:paddingLeft">20dp</item>
+        <item name="android:paddingRight">20dp</item>
+    </style>
+</resources>

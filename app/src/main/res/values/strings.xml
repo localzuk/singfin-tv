@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">SingFin TV</string>
+    <string name="setup_title">Karaoke server address</string>
+    <string name="setup_help">Use the number keys below, or select the box to type with a keyboard. Port 3967 is added unless you enter another one.</string>
+    <string name="setup_hint">192.168.1.50:3967</string>
+    <string name="delete">Delete</string>
+    <string name="connect">Connect</string>
+    <string name="save_anyway">Save anyway</string>
+    <string name="cancel">Cancel</string>
+    <string name="checking">Checking %1$s…</string>
+    <string name="invalid_address">That doesn\'t look like an address. Try something like 192.168.1.50:3967</string>
+    <string name="check_failed">Can\'t find a karaoke server at %1$s. Check the address, and that this device is on the same Wi-Fi.</string>
+    <string name="loading">Connecting to %1$s…</string>
+    <string name="unreachable">Can\'t reach %1$s\nTrying again every few seconds. Press Back for the menu.</string>
+    <string name="old_webview">Android System WebView on this device is version %1$d. The karaoke screen needs 111 or newer and may look wrong until it is updated.</string>
+    <string name="menu_play">Play / pause</string>
+    <string name="menu_skip">Skip song</string>
+    <string name="menu_queue">Show / hide queue</string>
+    <string name="menu_reload">Reload</string>
+    <string name="menu_address">Change server address</string>
+    <string name="menu_exit">Close app</string>
+</resources>
