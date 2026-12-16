@@ -30,12 +30,16 @@ It works with the original project and with
 
 ## Install
 
-The app isn't in an app store, so build it as described below and sideload the APK. Either copy
-it to the device and open it in a file manager, or use `adb`:
+The app isn't in an app store, so you sideload it:
 
-```bash
-adb install app/build/outputs/apk/release/app-release.apk
-```
+1. Download `SingFinTV.apk` from the
+   [latest release](https://github.com/localzuk/singfin-tv/releases/latest)
+2. Open it on the device, for example from a USB stick with a file manager, and allow installing
+   from unknown sources if asked. Or install it from a computer:
+
+   ```bash
+   adb install SingFinTV.apk
+   ```
 
 Then open SingFin TV and enter the server's address, such as `192.168.1.50`. Port 3967 is added
 unless you enter another one.
@@ -65,6 +69,7 @@ The APK is written to `app/build/outputs/apk/release/`.
 **Signing:** release builds are signed with your own computer's Android debug key. That's fine for
 sideloading, but Android only installs an update over an app signed with the same key. To update a
 device from another computer, copy `~/.android/debug.keystore` across or uninstall the app first.
+The same goes for switching between the released APK and one you built yourself.
 Raise `versionCode` in `app/build.gradle.kts` for each update.
 
 **Icon:** `art/make_icon.py` draws the icon and banner. Run it after changing the drawing; it needs
