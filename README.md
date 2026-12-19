@@ -9,8 +9,8 @@ An Android app that turns a projector, TV box or tablet into the big screen for
 server's `/tv` page full screen and lets you control it with a remote.
 
 It works with the original project and with
-[my fork](https://github.com/localzuk/karaoke-for-jellyfin), which adds a jukebox mode and music
-quiz games.
+[my fork](https://github.com/localzuk/karaoke-for-jellyfin), which adds a jukebox mode with
+playlists, and music quiz games.
 
 ## Features
 
@@ -18,6 +18,7 @@ quiz games.
   works from a remote. You can change it later from the menu
 - **Full screen**, and the screen stays on
 - **Plays by itself**: songs start from the queue without a tap
+- **Background music**: with the fork's Jukebox mode, a playlist keeps playing between requests
 - **Ready for games**: shows the fork's music quizzes, with their music, on the big screen
 - **Remote, touch or keyboard** control
 - **Reconnects by itself** if the server or Wi-Fi drops out
@@ -76,6 +77,16 @@ Raise `versionCode` in `app/build.gradle.kts` for each update.
 
 **Icon:** `art/make_icon.py` draws the icon and banner. Run it after changing the drawing; it needs
 Python 3 and either `rsvg-convert` or ImageMagick.
+
+## Jukebox playlists
+
+With [my fork](https://github.com/localzuk/karaoke-for-jellyfin) of the server in Jukebox mode, the
+host can pick a Jellyfin playlist on the admin page. It plays on the big screen whenever nobody has
+queued a song, in order or shuffled, once or forever, so the music never stops. Songs added from
+phones still play first.
+
+The app needs no setting for this: it plays the songs as they come, without a tap, and if the
+server or Wi-Fi drops out it reconnects and carries on.
 
 ## Games
 
